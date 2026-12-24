@@ -1,0 +1,4 @@
+viewer.local.html
+*.zip
+*.dat
+__pycache__/
